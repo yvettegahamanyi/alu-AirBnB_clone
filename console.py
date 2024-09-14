@@ -4,6 +4,10 @@ This file defines the console class which will
 serve as the entry point of the entire project
 """
 
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from cmd import Cmd
 from models import storage
 from models.engine.errors import *
